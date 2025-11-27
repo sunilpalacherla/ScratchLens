@@ -1,0 +1,41 @@
+# Flutter
+.dart_tool/
+.packages
+.pub/
+build/
+flutter_*.log
+
+# Android
+android/.gradle/
+android/app/build/
+android/app/proguard-rules.pro
+android/gradle.properties
+android/gradlew
+android/gradlew.bat
+
+# iOS
+ios/Pods/
+ios/Runner.xcworkspace/xcuserdata/
+ios/Flutter/Flutter.podspec
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+
+# Screenshots and recordings for testing
+screenshots/
+recordings/
+
+# Generated files
+lib/generated_plugin_registrant.dart

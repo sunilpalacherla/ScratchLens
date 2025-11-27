@@ -1,0 +1,17 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    avoid_print: false  # Allow debug prints for development
+    prefer_const_constructors: true
+    prefer_const_literals_to_create_immutables: true
+    unnecessary_null_checks: true
+    unused_local_variable: true
+    dead_code: true
+
+analyzer:
+  exclude:
+    - build/**
+    - ios/**
+    - android/**
+    - "*.g.dart"
